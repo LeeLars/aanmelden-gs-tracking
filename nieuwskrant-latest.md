@@ -1,72 +1,69 @@
 # MIJN NIEUWSKRANT
-### Maandag 30 november 2026
+### Dinsdag 1 december 2026
 ---
-# Nieuwsoverzicht 2026-11-30
-
-## 🇧🇪 Belgie
-- **Begrotingscrisis: coalitie zoekt €13 miljard, Vooruit stelt ultimatum** De federale regering van premier **Bart De Wever** zit in zwaar weer: de besparingsdoelstelling is opgelopen tot **€13 miljard** en coalitiepartner **Vooruit** weigert verder te praten zonder garanties over loonindexering en een bijdrage van de rijksten. Politicoloog **Carl Devos** noemt de coalitie "klinisch dood". (VRT NWS, 29 nov 2026, https://www.vrt.be/vrtnws/en/2026/11/25/flemish-socialist-vooruit-ups-the-ante-in-budget-talks/)
+## 🇧🇪 België
+- **Begrotingscrisis escaleert: premier De Wever biedt ontslag aan** De Belgische premier **Bart De Wever** bood op 2 november zijn ontslag aan bij **Koning Filip** nadat coalitiepartners er niet in slaagden een akkoord te bereiken over **€10 miljard** aan besparingen en belastingverhogingen voor de begroting van 2027. De partijvoorzitters zoeken nog steeds een uitweg uit de impasse; een noodbegroting via voorlopige twaalfden wordt steeds waarschijnlijker. (Brussels Times / VRT NWS, november 2026, https://www.brusselstimes.com/belgium/2387762/belgian-pm-de-wever-to-offer-resignation-after-failed-budget-talks-tbtb)
 ---
 
 ## 🇳🇱 Nederland
-- **Coalitiecrisis rond belastingplan: VVD stemde tegen eigen kabinet** Het minderheidskabinet van premier **Rob Jetten** (D66) wankelt nadat de **VVD** tegen het belastingplan stemde. Oud-premier **Sybrand Buma** is aangesteld als bemiddelaar tussen kabinet en oppositie, maar de toekomst van het kabinet blijft onzeker. (NOS, 17 nov 2026, https://nos.nl/artikel/2639872-17-11-in-nieuwsuur-de-laatste-ontwikkelingen-uit-den-haag)
+- **Kabinet-Jetten worstelt met begrotingstekort van €8 miljard** Het minderheidskabinet van premier **Rob Jetten** (D66, CDA, VVD) kampt met een begrotingstekort dat in de eerste helft van 2026 opliep tot **€8 miljard**. PRO-leider **Jesse Klaver** sprak van "enorme" meningsverschillen bij de eerste begrotingsbesprekingen; Rabobank verwacht desondanks economische groei dankzij hogere consumenten- en overheidsuitgaven. (NL Times, 2026, https://nltimes.nl/taxonomy/term/94550)
 ---
 
 ## 🇹🇷 Turkije
-- **Werkloosheid daalt naar 8,3% — laagterecord houdt 3,5 jaar aan** Het Turkse statistiekbureau meldde dat de werkloosheid in oktober daalde naar **8,3%**, een daling van **0,1 procentpunt**. Hiermee houdt de reeks van enkelvoudige werkloosheidscijfers al **3,5 jaar** aan. Tegelijk kromp het handelstekort met **11,4%** dankzij exportgroei naar **$25,9 miljard**. (Daily Sabah, 30 nov 2026, https://www.dailysabah.com/business/economy/turkiyes-single-digit-unemployment-streak-reaches-35-years)
+- **Turkse economie groeit 3% in derde kwartaal, boven verwachting** Het Turkse bbp steeg in het derde kwartaal met **3%** op jaarbasis, boven de prognoses, gedragen door een opleving in de landbouwsector. Minister van Financiën **Mehmet Şimşek** verwacht dat de jaargroei iets onder het doel van **3,3%** uitkomt. De fabrieksactiviteit daalde echter naar een PMI van **46,8** in november. (Daily Sabah, 1 december 2026, https://www.dailysabah.com/business/economy/turkish-economy-beats-forecasts-to-expand-3-in-q3-on-farm-rebound)
 ---
 
 ## 🇫🇷 Frankrijk
-- **Melenchon eist herziening relatie met Duitsland voor presidentsrace** Presidentskandidaat **Jean-Luc Melenchon** (La France Insoumise), die als tweede in de peilingen staat, riep tijdens een bezoek aan Berlijn op tot een "grondige herziening" van de Frans-Duitse betrekkingen. De verkiezingen van **april 2027** naderen terwijl het **bbp kromp** in Q3 en de staatsschuld op **120% van het bbp** staat. (France24, 27 nov 2026, https://www.france24.com/en/france/20261127-french-far-left-candidate-m%C3%A9lenchon-demands-thorough-overhaul-germany-ties)
+- **Macron waarschuwt Trump zich niet te mengen in Franse presidentsverkiezingen** President **Emmanuel Macron** zei maandag dat de Amerikaanse president **Donald Trump** zich niet moet "bemoeien" met de Franse presidentsverkiezingen, waarin extreemrechtse leider **Marine Le Pen** de peilingen domineert voor de eerste ronde in april. Tegelijk hervatten cruciale begrotingsbesprekingen terwijl de regering twee moties van wantrouwen het hoofd moet bieden. (France 24, 1 december 2026, https://www.france24.com/en/france/20261201-macron-trump-french-presidential-election)
 ---
 
 ## 🇩🇪 Duitsland
-- **Bundestag keurt begroting 2027 goed: €556 miljard, stroombelasting naar EU-minimum** De Bundestag stemde in met de begroting van **€556 miljard** voor 2027. De **stroombelasting** wordt voor alle consumenten verlaagd naar het Europese minimum en de bijdrage aan de pensioenverzekering daalt met **€3 miljard**. Tegelijk blijft de ontevredenheid in het bedrijfsleven groot: **90%** van de ondernemingen vindt dat de regering te traag hervormt. (Handelsblatt, 29 nov 2026, https://www.handelsblatt.com/politik/deutschland/budget-und-steuern-bundestag-beschliesst-haushalt-aber-noch-offene-fragen/100273163.html)
+- **Ford sluit autoproductie in Keulen in 2028: 2.300 banen getroffen** Autofabrikant **Ford** kondigde aan de voertuigproductie in zijn **hoofdfabriek in Keulen** in 2028 te beëindigen, waardoor circa **2.300 arbeidsplaatsen** verdwijnen. SPD-politici bekritiseren de bedrijfsleiding. Ondertussen keurde de Bundestag de begeleidende wet bij de **begroting 2027** goed met 317 stemmen voor en 260 tegen. (Handelsblatt, 1 december 2026, https://www.handelsblatt.com/unternehmen/industrie/koeln-aus-es-raecht-sich-jetzt-spd-politiker-kritisieren-ford-spitze/100274051.html)
 ---
 
 ## 🇷🇺 Rusland
-- **Exportverbod op edelmetaalschroot verlengd tot mei 2027** De Russische regering heeft het exportverbod op afval en schroot van edelmetalen met zes maanden verlengd, tot **31 mei 2027**. Ondertussen steeg de olie-export naar India naar **1,75 miljoen vaten per dag** in november, en pauseren **zeven OPEC+-landen** hun maandelijkse overleg over productiequota tot juni 2027. (TASS, 30 nov 2026, https://tass.com/politics/2226985)
+- **Poetin stelt maatregelen voor om Russische aandelenmarkt te stutten** Op het VTB-investeringsforum "Russia Calling!" presenteerde president **Vladimir Poetin** voorstellen om de beurs te ondersteunen, waaronder voorspelbaardere dividenduitkeringen en een grotere rol voor institutionele beleggers. Minister **Maxim Resjetnikov** meldde dat de bbp-groei in 2026 boven de prognose van **0,6%** kan uitkomen, aangezien de groei in de eerste negen maanden **0,8%** bedroeg. (TASS, 1 december 2026, https://tass.com/economy/2227615)
 ---
 
 ## 🇬🇧 Verenigd Koninkrijk
-- **Herfstbegroting 2026: OBR verhoogt groeiprognose naar 1,2%** De Britse regering presenteerde een begroting die reageert op mondiale economische stormen. Het **OBR** verhoogde de groeiraming voor 2026 naar **1,2%** en het VK noteerde de snelste bbp-groei in de **G7** in de eerste helft van het jaar. Brede belastingverhogingen werden afgewezen, maar het **Gulf-handelsakkoord** — het eerste G7-akkoord met Golfstaten — moet jaarlijks **£3,7 miljard** opleveren. (gov.uk, 28 okt 2026, https://gov.uk/government/publications/budget-2026-document/budget-2026-html)
+- **Starmer bereid Britse troepen naar Oekraïne te sturen voor vredesgaranties** Premier **Keir Starmer** bevestigde dat het VK klaar is om "boots on the ground, planes in the air" in te zetten om een toekomstig vredesakkoord met Oekraïne te handhaven. Het parlement krijgt een stemming over troepeninzet. Ondertussen waarschuwen economen voor bezuinigingen nu de economische groei hapert en minister van Financiën **Rachel Reeves** onder druk staat om noodoverleg met banken te beleggen. (Yahoo News / AOL, december 2026, https://www.aol.com/news/uk-politics-live-rupert-lowe-113330920.html)
 ---
 
 ## 🇺🇸 Verenigde Staten
-- **Morgan Stanley: "Koop aandelen nu, Fed gaat minder verhogen dan verwacht"** Strateeg **Michael Wilson** van Morgan Stanley adviseerde klanten om nu aandelen te kopen, met het argument dat de Fed minder zal verkrappen dan de markt vreest. Eerder deze week bereikten de **S&P 500** en **Dow Jones** correctiegebied. President **Trump** noemde het herziene bbp-cijfer van **4,3% op jaarbasis** (Q3) "nep" en eiste een onderzoek. (Bloomberg, 30 nov 2026, https://www.bloomberg.com/news/articles/2026-11-30/morgan-stanley-s-wilson-says-buy-stocks-before-fed-risks-clear)
+- **Nvidia-CEO Huang getuigt voor Congres over AI en nationale veiligheid** **Jensen Huang**, CEO van Nvidia, opent een week van hoorzittingen in het Huis van Afgevaardigden met een besloten getuigenis over **nationale veiligheid, AI en Chinese spionage**. President **Trump** opperde een overheidsbelang in de chipmaker, waarna futures stegen. De Witte Huis-stafchef **Stephen Miller** drong er bij Republikeinen op aan vaart te maken in de lame-duck sessie. (Bloomberg, 1 december 2026, https://www.bloomberg.com/news/newsletters/2026-12-01/nvidia-ceo-kicks-off-week-of-high-stakes-congressional-hearings)
 ---
 
 ## 🇮🇳 India
-- **Bbp groeit 7,8% in Q1 2026-27 — boven verwachting van RBI** India's reele bbp groeide met **7,8%** in het eerste kwartaal van fiscaal jaar 2026-27, ruim boven de **7,0%** die de Reserve Bank of India had voorspeld. Premier **Modi** benadrukte dat de economische veerkracht India op koers houdt naar zijn doel om in **2047** een ontwikkeld land te zijn. Over heel FY26 kwam de groei uit op **7,7%**. (PIB/pmindia.gov.in, sep 2026, https://www.pmindia.gov.in/en/news_updates/pm-welcomes-indias-robust-8-2-gdp-growth-in-q2-2025-26/)
+- **Wereldbank verhoogt India's groeiprognose voor FY27 naar 7,1%** De **Wereldbank** schroefde in oktober haar groeiverwachting voor India in fiscaal jaar 2027 op naar **7,1%**, een verhoging van **50 basispunten** ten opzichte van de aprilraming van 6,6%. Het ministerie van Financiën schat de Q2-groei op **7,35%**. De **RBI** vergadert deze week (2-4 december) over het rentebeleid, met de huidige repo-rente op **5,50%**. (Business Today, 6 oktober 2026, https://businesstoday.in/latest/economy/story/world-bank-scales-up-indias-fy27-gdp-growth-projection-to-7-1-percent-559760-2026-10-06)
 ---
 
 ## 🇨🇳 China
-- **VS overweegt herinvoering 20%-tarief op Chinese goederen, inclusief smartphones** Het bureau van de **US Trade Representative** bereidt een voorstel voor om een tarief van **20%** opnieuw in te voeren op Chinese producten die sinds februari waren vrijgesteld, waaronder **smartphones en halfgeleiders**. Goldman Sachs waarschuwt voor de impact. Ondertussen steeg de Chinese **fabrieks-PMI** licht naar **49,4** in november, nog steeds onder de groeidrempel. (Caixin Global / SCMP, 26-30 nov 2026, https://www.caixinglobal.com/news/)
+- **Chinese fabrieks-PMI stijgt licht naar 49,4 in november** De officiële **manufacturing PMI** van China steeg in november met **0,1 punt** naar **49,4**, nog steeds onder de groeigrens van 50. De productie-subindex herstelde naar **50,5**. De hightech-maakindustrie groeide voor de **22e maand** op rij. Beijing voerde nieuwe exportbeperkingen op robots in te midden van de techstrijd met de VS. (Global Times, 30 november 2026, https://www.globaltimes.cn/page/202611/1375316.shtml)
 ---
 
 ## 🇯🇵 Japan
-- **Industriele productie daalt onverwacht 1,6% in oktober** De Japanse industriele productie daalde in oktober met **1,6%** ten opzichte van september, terwijl economen een stijging van **2,1%** hadden verwacht. De daling kwam vooral door minder productie van **halfgeleiderapparatuur**. Tegelijk stegen de kerninflatieprijzen in Tokio met **2,9%** in november, wat de verwachting voedt dat de **Bank of Japan** op 17-18 december opnieuw de rente verhoogt. (Japan Times, 30 nov 2026, https://japantimes.co.jp/business/2026/11/30/economy/industrial-production-october)
+- **Bank of Japan waarschijnlijk op weg naar renteverhoging in december** Functionarissen van de **Bank of Japan** zien een grote kans op een renteverhoging vanaf **1,25%** op de vergadering die eindigt op **18 december**; marktprijzen impliceren **93%** kans. De inflatie in Tokio steeg naar **2,9%** in november, het hoogste niveau sinds juli 2025. Ondertussen stemde het Lagerhuis voor een wetsvoorstel om **31 zetels** in het proportionele stelsel te schrappen. (The Japan Times, 1 december 2026, https://www.japantimes.co.jp/business/2026/12/01/economy/boj-officials-december-hike/)
 ---
 
----
+## 📊 Marktoverzicht
 
-## 📊 Marktoverzicht — 30 november 2026
-
-| Instrument | Koers | Verandering |
+| Instrument | Koers | Bron |
 |---|---|---|
-| Bitcoin (BTC) | $59.370 | −23% deze maand |
-| Ethereum (ETH) | $1.656 | −0,1% (24u) |
-| Goud (XAU) | $3.640/oz | +3,5% (dag) |
-| Brent crude | $90,84/vat | −1,9% (dag) |
-| EUR/USD | 1,0935 | −0,30% |
-| S&P 500 | 7.297 | +1,6% (vr) |
-| AEX | 1.102 | +0,5% (ma middag) |
-| DAX | 25.441 | +0,9% (vr) |
-| Nikkei 225 | 59.803 | +1,9% (vr) |
+| Bitcoin (BTC) | ~$60.200 | CoinGecko/Fortune, 1 dec |
+| Ethereum (ETH) | ~$2.230 | Fortune, eind okt* |
+| Goud (XAU) | ~$3.650/oz | Kitco/Fortune, 30 nov–1 dec |
+| Brent crude | ~$92/vat | Yahoo Finance, 30 nov |
+| EUR/USD | ~1,12 | Trading Economics, Q4-schatting |
+| S&P 500 | 7.345 | FRED, 30 nov |
+| AEX | 1.099 | Newsquawk, 30 nov |
+| DAX | 25.374 | Ad Hoc News, 30 nov |
+| Nikkei 225 | ~57.499 | BNN Bloomberg, 26 nov |
 
-*Bron: Fortune, CryptoTimes, RioTimes, Bloomberg, Headliner, Quant-Labs — 30 nov 2026*
+*ETH-koers is indicatief; december-data nog niet bevestigd.
 
 ---
 
 ## 🔗 De Grote Lijnen
 
-Begrotingsdruk is het dominante thema in Europa: België worstelt met een gat van €13 miljard, Duitsland snijdt in belastingen om de industrie overeind te houden, en Frankrijk kampt met een krimpende economie en een staatsschuld van 120% bbp — brandstof voor de radicale koerswijzigingen die Mélenchon bepleit richting 2027. Aan de marktkant versterkt de verwachting van verdere Fed-renteverhogingen de dollar (EUR/USD onder 1,10), wat Europese exporteurs helpt maar de druk op schulden in dollardenominatielanden vergroot. India en Turkije zwemmen tegen de stroom in met robuuste groeicijfers (7,8% en dalende werkloosheid), maar blijven kwetsbaar voor handelsoorlogsescalatie — de dreiging van herinvoering van 20%-tarieven op Chinese goederen kan via supply chains ook hen raken. Ondertussen maakt de goudprijs (+3,5% op één dag) duidelijk dat beleggers dekking zoeken: de combinatie van geopolitieke spanning, zwakke industriële data uit Japan en de crypto-uitverkoop (Bitcoin −23% in november) duwt kapitaal richting veilige havens.
+Begrotingscrises vormen de rode draad door Europa: België, Nederland en Frankrijk worstelen alle drie met miljardentekorten en politieke impasses, terwijl Duitsland zijn begroting 2027 door het parlement loodst maar tegelijkertijd industriële banen verliest door het vertrek van Ford uit Keulen. De spanning tussen economische groei en monetair beleid tekent zich scherp af — India en Turkije boeken bovengemiddelde groei, maar de Bank of Japan staat op het punt de rente te verhogen naar het hoogste niveau in jaren, en China's industrie krimpt ondanks gerichte stimulering. Geopolitiek schuift het Westen richting escalatie: het VK biedt troepen aan voor Oekraïne, de VS trekken de AI-veiligheidsagenda naar zich toe via Nvidia-hoorzittingen, en Macron waarschuwt Trump zich afzijdig te houden bij de Franse verkiezingen. Op de markten weerspiegelt de druk zich in een Bitcoin die ver onder zijn recordhoogte van $126.000 handelt, een goudprijs die na de piek van $5.589 in januari ruim een derde is gedaald, en een S&P 500 die ondanks een sterk novemberherstel de slechtste maand sinds 2008 amper ontliep.
+---
