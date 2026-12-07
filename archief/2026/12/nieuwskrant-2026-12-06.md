@@ -1,50 +1,50 @@
 # MIJN NIEUWSKRANT
 ### Zondag 6 december 2026
 ---
-# Nieuwsscan 2026-12-07
+# Nieuwsoverzicht 2026-12-06
 
 ## 🇧🇪 België
-- **Begrotingscrisis: De Wever roept coalitie terug voor spoedoverleg maandag** Premier **Bart De Wever** heeft zijn coalitie opgeroepen voor nieuwe begrotingsgesprekken op maandag 7 december, na drie mislukte onderhandelingsrondes. De regering moet **meer dan €10 miljard** aan besparingen vinden voor 31 december, terwijl de Europese Commissie een begrotingstekort van **5,2% bbp** voorspelt. Eerder gingen **70.000 mensen** de straat op tegen de besparingsplannen. (Brussels Morning, 7 december 2026, https://brusselsmorning.com/bart-de-wever-calls-e10b-budget-talks-in-brussels-2026/107292/)
+- **Belgische regeringscrisis na instorten begrotingsonderhandelingen** De coalitie onder premier **Bart De Wever** is in zwaar weer beland nadat de begrotingsonderhandelingen zijn mislukt. Tegelijkertijd waarschuwt **Euroclear** dat de lening op basis van bevroren Russische activa "zeer fragiel" is. Stakingen rond pensioenhervorming leidden tot vliegtuigannuleringen in Brussel. (Euronext/Euronews, december 2026, https://live.euronext.com/en/financial-news/belgian-government-crisis-after-budget-talks-collapse)
 ---
 
 ## 🇳🇱 Nederland
-- **OESO verhoogt groeiprognose, maar waarschuwt voor inflatie** De OESO verwacht dat de Nederlandse economie in 2026 met **1,6%** groeit, maar dat de groei in 2027 terugvalt naar **1,2%**. De inflatie daalde in november naar **3,4%**, maar de organisatie verwacht een tijdelijke stijging. De staatsschuld stijgt licht van **45,5%** naar **47,3% bbp** in 2028. (OECD Economic Outlook, december 2026, https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/netherlands_27d6b193.html)
+- **Oud-premier Sybrand Buma bemiddelt als 'coalitietherapeur' voor kabinet-Jetten I** Het minderheidskabinet van **Rob Jetten** wankelt na een politieke ruzie over belastingbeleid die dreigde met vervroegde verkiezingen. **Buma** is nu in zijn tweede week als tijdelijk bemiddelaar, terwijl Nederland sinds 2020 zo'n **40%** van de tijd een demissionair kabinet had. (FrontPages.EU, 1 december 2026, https://buttondown.com/frontpageseu/archive/netherlands-a-mediator-enters-the-coalition/)
 ---
 
 ## 🇹🇷 Turkije
-- **Turkije investeert $30 miljard in chips, batterijen en AI tegen 2030** Industrieminister **Mehmet Fatih Kacır** kondigde aan dat Turkije de bouw van **halfgeleiderinfrastructuur** in 2027 wil voltooien, in samenwerking met Qatar bij TÜBİTAK. Het parlement opende het debat over de begroting 2027 met doelen van **4,2% groei** en **21% inflatie**, terwijl de jaarinflatie in november op **30,1%** stond. (Daily Sabah, 7 december 2026, https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030)
+- **Erdoğan belooft verantwoording na crisis met beleggingsfondsen** President **Erdoğan** zei op 3 december dat verantwoordelijken voor de beleggingsfondscrisis ter verantwoording worden geroepen. De **Capital Markets Board** had in september de liquidatie bevolen van **131 fondsen** bij zeven vermogensbeheerders. Wijzigingen in de Kapitaalmarktwet worden versneld. (Hürriyet Daily News, 3 december 2026, https://hurriyetdailynews.com/erdogan-vows-accountability-over-investment-fund-crisis-230181)
 ---
 
 ## 🇫🇷 Frankrijk
-- **OESO: Frankrijk mist begrotingsdoel, tekort loopt op naar 5,6% bbp** De OESO waarschuwt dat Frankrijk zijn begrotingsdoelstelling van **5,4%** niet haalt door tegenvallende groei en stijgende rentelasten. Premier **Sébastien Lecornu** zei in Le Figaro dat de groei in 2027 onder de **1%** zal uitkomen en dat extra bezuinigingen nodig zijn. De presidentsverkiezingen van **2027** versterken de onzekerheid. (Bloomberg, 4 december 2026, https://www.bloomberg.com/news/articles/2026-12-04/france-to-miss-deficit-and-economic-growth-targets-oecd-says)
+- **Frankrijk glijdt af in recessie, economie krimpt 0,2% in derde kwartaal** **INSEE** herzag de bbp-cijfers voor Q3 2026 naar een krimp van **0,2%**, veroorzaakt door zwakke bedrijfsinvesteringen en vlakke consumentenvraag. Het begrotingstekort wordt geraamd op **5,5% van het bbp**, terwijl de presidentsverkiezingen van 2027 de ruimte voor bezuinigingen beperken. (Al Jazeera, 29 november 2026, https://aljazeera.com/news/2026/11/29/france-slips-into-recession-what-next-for-ailing-economy-as-elections-loom)
 ---
 
 ## 🇩🇪 Duitsland
-- **Economische malaise bedreigt politiek centrum in Duitsland** De aanhoudende industriële neergang voedt politieke versplintering, terwijl de CDU weigert met de AfD samen te werken en afhankelijk blijft van linkse coalitiepartners. Een **brandstofbelastingverlaging** loopt op 31 december af, waardoor benzineprijzen met **17 cent per liter** kunnen stijgen. Ondertussen kampt het land met een **Dunkelflaute** — periodes zonder wind en zon — die de stroomprijs naar recordhoogte duwt. (Asia Times, 4 december 2026, https://asiatimes.com/2026/12/germanys-economic-malaise-threatens-the-political-center/)
+- **Kabinet-Merz keurt brandstofprijsplafond goed per 1 januari 2027** Economieminister **Katherina Reiche** kreeg op 2 december groen licht voor een wetsvoorstel om benzine- en dieselprijzen te maximeren. De economie groeide slechts **0,1%** in Q3 2026 — het Statistisches Bundesamt herzag de eerdere schatting van 0,2% naar beneden. De **Iran-oorlog** drijft energieprijzen op. (Clean Energy Wire/Bursa.ro, december 2026, https://www.cleanenergywire.org/news/dispatch-germany-december-25)
 ---
 
 ## 🇷🇺 Rusland
-- **Rusland stopt met publicatie elektriciteitsverbruiksdata** Premier **Mikhail Misjoesjtin** tekende een decreet dat de Systeemoperator verbiedt om verbruikscijfers en netbeheerdata te publiceren, met ingang van **10 december** en terugwerkend tot **1 september**. De economie vertraagt: groei in het derde kwartaal daalde naar **1%** op jaarbasis. Ondertussen zegt het Kremlin de **confrontatie met de NAVO** economisch vol te kunnen houden. (The Moscow Times, 7 december 2026, https://themoscowtimes.com/2026/12/07/russia-to-withhold-electricity-consumption-data-as-it-restricts-access-to-energy-a812466)
+- **Poetin prijst hoge opkomst bij Doemaverkiezingen als 'kracht van het volk'** De resultaten van de verkiezingen voor de **Staatsdoema** tonen volgens Poetin de sterkte van de bevolking. De **Centrale Bank** verhoogde de inflatieverwachting voor 2026 naar **6,5–7%**, terwijl het Ministerie van Financiën het leenplan voor 2026 wil verlagen. Rusland en Turkije verlengden hun gascontract. (TASS, december 2026, https://tass.com/domestic-policy/2230355)
 ---
 
 ## 🇬🇧 Verenigd Koninkrijk
-- **OESO verhoogt Britse groeiraming naar 1,6%, maar rente kan stijgen** De OESO heeft de Britse groeiprognose voor 2026 verhoogd naar **1,6%** en verwacht **1,2%** in 2027, met een inflatiepiek van **4,5%**. Vicegouverneur **Sarah Breeden** hintte op een mogelijke renteverhoging in december, na de stijging van november naar **4%**. De productie-PMI steeg naar **53,0**, het hoogste in zes maanden. (Newshub UK, 4 december 2026, https://www.newshub.co.uk/economy/2026/12/04/oecd-raises-uk-growth-forecast-to-16-for-2026-and-12-for-2027/)
+- **Britse economie groeit sneller dan verwacht; speculatie over vervroegde verkiezingen** De economie groeide naar schatting **1,6%** in 2026, gedreven door AI-gerelateerde diensten, ruim boven de prognoses. **ABN AMRO** stelt de vraag of premier **Andy Burnham** vervroegde verkiezingen uitschrijft. De begrotingsruimte blijft krap ondanks de meevallende groei. (ABN AMRO Research, december 2026, https://www.abnamro.com/research/en/our-research/uk-can-the-ai-burnham-bounce-endure)
 ---
 
 ## 🇺🇸 Verenigde Staten
-- **VS verliest voor het eerst sinds juli banen; Fed verhoogt naar verwachting toch rente** De Amerikaanse economie verloor in november **6.000 banen**, terwijl economen een groei van **86.000** hadden verwacht. Desondanks wordt verwacht dat Fed-voorzitter **Kevin Warsh** op 8-9 december de rente met **0,25 procentpunt** verhoogt, bij een inflatie van **3,8%** en een 10-jaarsrente rond **5%**. (24/7 Wall St., 4 december 2026, https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/)
+- **Zwak banencijfer november wijst op vertragende Amerikaanse economie** Het novemberrapport toont een afkoelende arbeidsmarkt, met als kop "slowing economy bleeds jobs". President **Trump** ondertekende een wet die de voltooiing van de **Keystone XL**-pijpleiding mogelijk maakt. Ondertussen uit **72%** van de Amerikanen zorgen over de economie en heeft Trump een goedkeuring van **44%**. (Common Dreams, december 2026, https://www.commondreams.org/newswire/slowing-economy-bleeds-jobs-in-underwhelming-november-report)
 ---
 
 ## 🇮🇳 India
-- **India's bbp groeit 7,9%; RBI verhoogt rente met 50 basispunten** De Indiase economie groeide in het tweede kwartaal van FY2026-27 met **7,9%**, aangejaagd door een sterke industriële productie. De **RBI** verhoogde op 4 december de beleidsrente met **50 basispunten** naar **6%** en verhoogde de groeiraming voor FY27 naar **7,5%**. Buitenlandse investeerders pompten een record van **$17 miljard** in Indiase aandelen vorige maand. (Bloomberg, 3 december 2026, https://www.bloomberg.com/news/articles/2026-12-03/modi-s-summer-of-discontent-gives-way-to-political-market-gains)
+- **Premier Modi bedankt parlement voor steun aan vrouwenquotawetten** Op 3 december prees **PM Modi** parlementsleden die partijverschillen opzij zetten om de vrouwenquotawetsvoorstellen te steunen in de **Lok Sabha**. Het Hooggerechtshof oordeelde dat een FIR niet verplicht is voor **SFIO**-onderzoeken onder de Vennootschapswet. Het parlement vergaderde tot 3 december. (Business Standard, 3 december 2026, https://www.business-standard.com/beyond-business?time=1601198485)
 ---
 
 ## 🇨🇳 China
-- **Politbureau belooft banen en stabiliteit voor 21e partijcongres** Het Chinese Politbureau vergaderde en stelde een op **stabiliteit gerichte agenda** voor 2027 vast, met als prioriteit werkgelegenheid, in aanloop naar het **21e Partijcongres** komend najaar. De VS en China bereikten een fragiele wapenstilstand: beide landen verlagen tarieven op circa **$30 miljard** aan elkaars import. Op de luchthaven van Zhuhai toonde China twee versies van de **GJ-12 stealth-drone**. (SCMP, 7 december 2026, https://scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty)
+- **VS en China verlagen tarieven op $30 miljard aan import na top Trump-Xi** Na de recente top tussen **Trump** en **Xi Jinping** verlagen beide landen tarieven op circa **$30 miljard** aan goederen. Analisten noemen het akkoord "fragiel" — diepere handelsgeschillen blijven onopgelost. De minister van Financiën beloofde snellere overheidsuitgaven om de vastgoedcrisis en zwakke binnenlandse vraag te bestrijden. (SCMP, december 2026, https://scmp.com/economy/china-economy/article/3376256/chinas-data-centres-are-turning-money-spinners-firms-cities-export-ai-overseas)
 ---
 
 ## 🇯🇵 Japan
-- **Japanse bedrijven verhogen investeringen; yen zakt door ¥160-grens** Grote Japanse bedrijven verhoogden hun kapitaaluitgaven in het derde kwartaal met **2,2%**, het tweede achtereenvolgende kwartaal van stijging. Premier **Sanae Takaichi** stelde jaarlijkse gezinsuitkeringen tot **¥280.000** voor. De yen verzwakte voorbij **¥160** per dollar, waardoor de Bank of Japan overweegt de rente deze maand te verhogen. (Japan Times, 7 december 2026, https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/)
+- **Bank of Japan staat op punt rente te verhogen; kans geschat op 93%** Overnight index swaps prijzen een renteverhoging van **93%** in op de vergadering van **17-18 december**. De yen verzwakte voorbij **¥160** ondanks waarschuwingen van de autoriteiten. Premier **Sanae Takaichi** verdedigde ¥1,21 miljoen aan make-upkosten in haar politiek fondsverslag, terwijl een btw-verlaging voor april 2027 in de Senaat wordt besproken. (Japan Times, 6 december 2026, https://www.japantimes.co.jp/news/2026/12/06/japan/takaichi-defends-makeup-expenses/)
 ---
 
 ---
