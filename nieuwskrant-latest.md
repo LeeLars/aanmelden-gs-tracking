@@ -1,72 +1,71 @@
 # MIJN NIEUWSKRANT
-### Zaterdag 5 december 2026
+### Maandag 7 december 2026
 ---
-# Nieuwsoverzicht 2026-12-05
+# Nieuwsscan 2026-12-07
 
 ## 🇧🇪 België
-- **Begrotingscrisis: De Wever bevestigt noodbegroting voor 2027** De vijf coalitiepartners slaagden er niet in een meerjarenbegroting overeen te komen. Premier **Bart De Wever** bood zijn ontslag aan, maar **Koning Filip** weigerde dit en vroeg hem de onderhandelingen te hervatten. België start 2027 met een noodbegroting via **voorlopige twaalfden**, terwijl de coalitie zoekt naar **€9,2 miljard** aan besparingen. (Brussels Times, december 2026, https://www.brusselstimes.com/belgium/2393479/bitter-failure-pm-de-wever-confirms-belgian-emergency-budget-for-2027/)
+- **Begrotingscrisis: De Wever roept coalitie terug voor spoedoverleg maandag** Premier **Bart De Wever** heeft zijn coalitie opgeroepen voor nieuwe begrotingsgesprekken op maandag 7 december, na drie mislukte onderhandelingsrondes. De regering moet **meer dan €10 miljard** aan besparingen vinden voor 31 december, terwijl de Europese Commissie een begrotingstekort van **5,2% bbp** voorspelt. Eerder gingen **70.000 mensen** de straat op tegen de besparingsplannen. (Brussels Morning, 7 december 2026, https://brusselsmorning.com/bart-de-wever-calls-e10b-budget-talks-in-brussels-2026/107292/)
 ---
 
 ## 🇳🇱 Nederland
-- **EU steunt Nederland in verzet tegen Amerikaanse MATCH Act rond ASML** Handelsminister **Sjoerd Sjoerdsma** kreeg brede steun van EU-handelsministers tegen het Amerikaanse wetsvoorstel dat bondgenoten dwingt strengere exportcontroles in te voeren of sancties te riskeren. EU-handelscommissaris **Maroš Šefčovič** verklaarde dat controles tussen bondgenoten "afgesproken, niet opgelegd" moeten worden. Het voorstel zou **ASML** kunnen verbieden DUV-machines in China te onderhouden. (SCMP / DutchNews, december 2026, https://www.scmp.com/news/china/diplomacy/article/3376345/agreed-not-imposed-eu-backs-netherlands-fight-over-us-curbs-asmls-china-business)
+- **OESO verhoogt groeiprognose, maar waarschuwt voor inflatie** De OESO verwacht dat de Nederlandse economie in 2026 met **1,6%** groeit, maar dat de groei in 2027 terugvalt naar **1,2%**. De inflatie daalde in november naar **3,4%**, maar de organisatie verwacht een tijdelijke stijging. De staatsschuld stijgt licht van **45,5%** naar **47,3% bbp** in 2028. (OECD Economic Outlook, december 2026, https://www.oecd.org/en/publications/oecd-economic-outlook-volume-2026-issue-2_7d1b78b8-en/full-report/netherlands_27d6b193.html)
 ---
 
 ## 🇹🇷 Turkije
-- **Turkije kondigt $30 miljard aan techstimulansen aan voor chips, AI en batterijen** De regering plant meer dan **$30 miljard** aan investeringsprikkels tot 2030 voor hightech-industrie, waaronder **halfgeleiders, batterijen, kunstmatige intelligentie en industriële robotica**. Daarnaast wil Ankara de datacapaciteit verviervoudigen van 250 MW naar **1 gigawatt** en streeft het naar een eerste binnenlands ontwikkeld nucleair reactorprototype tegen 2030. (Daily Sabah, december 2026, https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030)
+- **Turkije investeert $30 miljard in chips, batterijen en AI tegen 2030** Industrieminister **Mehmet Fatih Kacır** kondigde aan dat Turkije de bouw van **halfgeleiderinfrastructuur** in 2027 wil voltooien, in samenwerking met Qatar bij TÜBİTAK. Het parlement opende het debat over de begroting 2027 met doelen van **4,2% groei** en **21% inflatie**, terwijl de jaarinflatie in november op **30,1%** stond. (Daily Sabah, 7 december 2026, https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030)
 ---
 
 ## 🇫🇷 Frankrijk
-- **Presidentskandidaten 2027 clashen over AI-soevereiniteit** Vijf kandidaten voor de opvolging van **Emmanuel Macron** debatteerden op een techconferentie in Parijs over kunstmatige intelligentie, belastingen op techbedrijven en hoe Europa kan concurreren met de VS en China. Ondertussen worstelt premier **Sébastien Lecornu** met een begrotingstekort: de regering mikt op **5% van het bbp** in 2027 via **€43 miljard** aan bezuinigingen, maar passage door het parlement is onzeker. (France 24, december 2026, https://www.france24.com/en/france-s-presidential-candidates-clash-on-how-to-achieve-ai-sovereignty)
+- **OESO: Frankrijk mist begrotingsdoel, tekort loopt op naar 5,6% bbp** De OESO waarschuwt dat Frankrijk zijn begrotingsdoelstelling van **5,4%** niet haalt door tegenvallende groei en stijgende rentelasten. Premier **Sébastien Lecornu** zei in Le Figaro dat de groei in 2027 onder de **1%** zal uitkomen en dat extra bezuinigingen nodig zijn. De presidentsverkiezingen van **2027** versterken de onzekerheid. (Bloomberg, 4 december 2026, https://www.bloomberg.com/news/articles/2026-12-04/france-to-miss-deficit-and-economic-growth-targets-oecd-says)
 ---
 
 ## 🇩🇪 Duitsland
-- **IW verwacht slechts 1% groei in 2027; coalitie verdeeld over hervormingen** Het Institut der deutschen Wirtschaft voorspelt slechts **circa 1% bbp-groei** in 2027 door hoge energieprijzen, zwakke investeringen en stijgende werkloosheid, met een begrotingstekort van **€217 miljard**. Minister van Financiën **Lars Klingbeil** (SPD) dringt er bij de Union op aan de inkomstenbelastinghervorming niet te blokkeren, terwijl een conflict tussen de SPD en Economieminister **Katherina Reiche** (CDU) de hervorming van de hernieuwbare-energiewet vertraagt. (Handelsblatt, 5 december 2026, https://handelsblatt.com/politik/konjunktur/konjunktur-iw-erwartet-nur-schwaches-wirtschaftswachstum-2027/100275293.html)
+- **Economische malaise bedreigt politiek centrum in Duitsland** De aanhoudende industriële neergang voedt politieke versplintering, terwijl de CDU weigert met de AfD samen te werken en afhankelijk blijft van linkse coalitiepartners. Een **brandstofbelastingverlaging** loopt op 31 december af, waardoor benzineprijzen met **17 cent per liter** kunnen stijgen. Ondertussen kampt het land met een **Dunkelflaute** — periodes zonder wind en zon — die de stroomprijs naar recordhoogte duwt. (Asia Times, 4 december 2026, https://asiatimes.com/2026/12/germanys-economic-malaise-threatens-the-political-center/)
 ---
 
 ## 🇷🇺 Rusland
-- **Lavrov leidt Russische delegatie naar Doha Forum; Europa trekt gas op recordtempo** Minister van Buitenlandse Zaken **Sergej Lavrov** arriveerde in Qatar voor het **24e Doha Forum** (5-6 december), waar hij de Russische positie over Oekraïne zal toelichten. Ondertussen meldde TASS dat Europa begin december gas onttrekt op een tempo dicht bij het **historische record**, met Duitse reserves die onder de **50%** zijn gedaald en Frankrijk op een historisch dieptepunt. (TASS, 5 december 2026, https://tass.com/politics/2230075)
+- **Rusland stopt met publicatie elektriciteitsverbruiksdata** Premier **Mikhail Misjoesjtin** tekende een decreet dat de Systeemoperator verbiedt om verbruikscijfers en netbeheerdata te publiceren, met ingang van **10 december** en terugwerkend tot **1 september**. De economie vertraagt: groei in het derde kwartaal daalde naar **1%** op jaarbasis. Ondertussen zegt het Kremlin de **confrontatie met de NAVO** economisch vol te kunnen houden. (The Moscow Times, 7 december 2026, https://themoscowtimes.com/2026/12/07/russia-to-withhold-electricity-consumption-data-as-it-restricts-access-to-energy-a812466)
 ---
 
 ## 🇬🇧 Verenigd Koninkrijk
-- **Starmer bereid Britse troepen naar Oekraïne te sturen voor vredeshandhaving** Premier **Keir Starmer** bevestigde dat het VK klaar is om "boots on the ground, planes in the air" in te zetten als onderdeel van een Europese vredesmacht in Oekraïne. Samen met de Franse president **Macron** tekende hij een trilateraal akkoord met **Zelensky** dat de deur opent voor troepenontplooiing na een vredesakkoord. Er wordt gesproken over een Europese macht van tot **30.000 militairen**; het parlement moet de uitzending goedkeuren. (Yahoo News / Bloomberg, december 2026, https://www.yahoo.com/news/uk-ready-put-boots-ground-070756855.html)
+- **OESO verhoogt Britse groeiraming naar 1,6%, maar rente kan stijgen** De OESO heeft de Britse groeiprognose voor 2026 verhoogd naar **1,6%** en verwacht **1,2%** in 2027, met een inflatiepiek van **4,5%**. Vicegouverneur **Sarah Breeden** hintte op een mogelijke renteverhoging in december, na de stijging van november naar **4%**. De productie-PMI steeg naar **53,0**, het hoogste in zes maanden. (Newshub UK, 4 december 2026, https://www.newshub.co.uk/economy/2026/12/04/oecd-raises-uk-growth-forecast-to-16-for-2026-and-12-for-2027/)
 ---
 
 ## 🇺🇸 Verenigde Staten
-- **VS verliest onverwacht banen in november; markten rekenen op Fed-pauze** Amerikaanse werkgevers schrapten onverwacht banen in november, en eerdere maanden werden neerwaarts bijgesteld. De arbeidsmarkt zit vast in een patroon van **weinig aannames en weinig ontslagen**. De tweejaarsrente daalde met **10 basispunten** naar 4,78% en de tienjaarsrente met **9 basispunten** naar 5%. President **Trump** duwt ondertussen een defensiebegroting van **$1,5 biljoen** door een verdeeld Congres. (Bloomberg, 5 december 2026, https://bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november)
+- **VS verliest voor het eerst sinds juli banen; Fed verhoogt naar verwachting toch rente** De Amerikaanse economie verloor in november **6.000 banen**, terwijl economen een groei van **86.000** hadden verwacht. Desondanks wordt verwacht dat Fed-voorzitter **Kevin Warsh** op 8-9 december de rente met **0,25 procentpunt** verhoogt, bij een inflatie van **3,8%** en een 10-jaarsrente rond **5%**. (24/7 Wall St., 4 december 2026, https://247wallst.com/economy/2026/12/04/the-u-s-just-lost-6000-jobs-and-wage-growth-fell-behind-3-8-inflation-why-kevin-warshs-fed-is-still-poised-to-raise-rates-in-december/)
 ---
 
 ## 🇮🇳 India
-- **India vaart eigen koers in gefragmenteerde wereldeconomie; inflatiedruk neemt toe** India's private sector groeit sterk ondanks mondiale onzekerheid, maar de **voedselprijsinflatie** liep op tot **8,94%** in oktober en de landbouwgroei vertraagde naar **2,1%**. De **Reserve Bank of India** staat onder druk om de inflatie te beteugelen, terwijl het land kwetsbaar blijft door zijn afhankelijkheid van **energie-import**. De roepie herstelde recent circa **1,5%** tegen de dollar na dalende olieprijzen. (Armstrong Economics / Business Today, december 2026, https://www.armstrongeconomics.com/international-news/india/india-is-winning-in-a-fragmented-world-economy/)
+- **India's bbp groeit 7,9%; RBI verhoogt rente met 50 basispunten** De Indiase economie groeide in het tweede kwartaal van FY2026-27 met **7,9%**, aangejaagd door een sterke industriële productie. De **RBI** verhoogde op 4 december de beleidsrente met **50 basispunten** naar **6%** en verhoogde de groeiraming voor FY27 naar **7,5%**. Buitenlandse investeerders pompten een record van **$17 miljard** in Indiase aandelen vorige maand. (Bloomberg, 3 december 2026, https://www.bloomberg.com/news/articles/2026-12-03/modi-s-summer-of-discontent-gives-way-to-political-market-gains)
 ---
 
 ## 🇨🇳 China
-- **Hang Seng Tech Index breidt uit van 30 naar 50 aandelen; focus op AI en chips** China's beurzen herschikken grote indices ten gunste van **AI- en chipbedrijven**. De Hang Seng Tech Index groeit van **30 naar 50 bedrijven** per 7 december, terwijl de CSI 300 en andere indices op 12 december volgen. AI-bedrijf **MiniMax** steeg **48%** na de lancering van zijn vlaggenschipmodel, en de omzet van grote elektronicafabrikanten groeide **21,4%** jaar-op-jaar in de eerste tien maanden van 2026. (SCMP / Caixin, december 2026, https://www.scmp.com/business/china-business/article/3355523/china-index-reshuffle-entrench-tech-trades-and-boost-ai-rally-brokerages)
+- **Politbureau belooft banen en stabiliteit voor 21e partijcongres** Het Chinese Politbureau vergaderde en stelde een op **stabiliteit gerichte agenda** voor 2027 vast, met als prioriteit werkgelegenheid, in aanloop naar het **21e Partijcongres** komend najaar. De VS en China bereikten een fragiele wapenstilstand: beide landen verlagen tarieven op circa **$30 miljard** aan elkaars import. Op de luchthaven van Zhuhai toonde China twee versies van de **GJ-12 stealth-drone**. (SCMP, 7 december 2026, https://scmp.com/economy/china-economy/article/3377096/politburo-vows-secure-jobs-stabilise-economy-amid-domestic-global-uncertainty)
 ---
 
 ## 🇯🇵 Japan
-- **Yen nadert 160 per dollar; markt rekent op renteverhoging Bank of Japan** De yen verzwakte tot boven de **¥159** per dollar, met traders die **93% kans** geven op een renteverhoging door de **Bank of Japan** op de komende vergadering (naar verwachting van 1,25% naar **1,50%**, het hoogste niveau sinds 1995). Minister van Financiën besprak de marktonrust met zijn Amerikaanse collega. Vakbondsfederatie **Rengo** eist loonstijgingen van circa **6%** voor 2027. (Japan Times / TradingEconomics, december 2026, https://tradingeconomics.com/japan/currency/news/584844)
+- **Japanse bedrijven verhogen investeringen; yen zakt door ¥160-grens** Grote Japanse bedrijven verhoogden hun kapitaaluitgaven in het derde kwartaal met **2,2%**, het tweede achtereenvolgende kwartaal van stijging. Premier **Sanae Takaichi** stelde jaarlijkse gezinsuitkeringen tot **¥280.000** voor. De yen verzwakte voorbij **¥160** per dollar, waardoor de Bank of Japan overweegt de rente deze maand te verhogen. (Japan Times, 7 december 2026, https://www.japantimes.co.jp/business/2026/12/01/economy/japan-capex-july-september-up/)
 ---
 
-## 📊 Marktoverzicht (5 december 2026)
+## 📊 Marktoverzicht
+*Slotkoersen vr 4 dec / crypto & grondstoffen zo 7 dec*
 
-| Instrument     | Koers / Stand       | Verandering       |
-|----------------|--------------------:|------------------:|
-| **Bitcoin**    | ~$43.700            | −17% (24u)        |
-| **Ethereum**   | ~$1.850             | −20% (24u, gesch.)|
-| **Goud**       | $3.797 /oz          | +1,7% (4 dec)     |
-| **Brent olie** | $91,63 /vat         | −6,8% (week)      |
-| **EUR/USD**    | ~1,10               | Dollar op 20-mnd high |
-| **S&P 500**    | 7.297               | −1,5% (4 dec)     |
-| **AEX**        | ~1.123              | futures (5 dec)   |
-| **DAX**        | ~25.975             | futures (5 dec)   |
-| **Nikkei 225** | ~63.000             | ±0% (schatting)   |
+| Instrument | Koers | Δ |
+|---|---|---|
+| **Bitcoin (BTC)** | $46.750 | ▲ herstel na quantum-dip naar $40.700 |
+| **Ethereum (ETH)** | $1.480 | ▲ +7% na quantum-vrees ebt weg |
+| **Goud** | $3.780/oz | ▲ haven-vraag door zwakke banendata VS |
+| **Brent** | $92,50/vat | ≈ aanbodoverschot vs. geopolitiek |
+| **EUR/USD** | 1,082 | ▼ 7e verliesdag, dollar dominant vóór Fed |
+| **S&P 500** | 7.297 | ▼ −1,5% op chipverkoop |
+| **AEX** | 1.118 | ≈ vlak, +0,1% |
+| **DAX** | 25.917 | ≈ vlak, +0,4% |
+| **Nikkei 225** | 59.945 | ▼ −2,7% AI-uitverkoop |
 
-*Bronnen: CoinGlass, TradingEconomics, CNBC, Investing.com. Exacte slotstanden kunnen afwijken; raadpleeg een live koersbron voor actuele prijzen.*
-
+> **Sentiment:** Crypto Fear & Greed Index op **8** (extreme angst). Markten wachten op Fed-rentebesluit (wo 10 dec) en VS-inflatiecijfers (CPI).
 ---
 
 ## 🔗 De Grote Lijnen
 
-Europa staat aan meerdere fronten onder druk: **begrotingscrises** in België, Frankrijk en Duitsland laten zien dat het continent worstelt om fiscale discipline te combineren met investeringen in defensie en energie — terwijl de Europese gasreserves in recordtempo slinken en de afhankelijkheid van dure LNG groeit. De **chipoorlog** tussen de VS en China escaleert via de MATCH Act en raakt Europa in het hart: Nederland verdedigt ASML met EU-steun, terwijl Turkije en China juist versneld investeren in eigen halfgeleidercapaciteit om minder kwetsbaar te worden. Op het geopolitieke toneel naderen de contouren van een **Oekraïne-vredesakkoord** — het Brits-Franse aanbod van grondtroepen en Lavrovs aanwezigheid in Doha wijzen op intensiverende diplomatie — maar de financiering van een Europese vredesmacht botst direct met de krappe begrotingen. Ondertussen wordt de **mondiale monetaire divergentie** steeds scherper: de Fed pauzeert na onverwacht banenverlies, Japan staat op het punt rentes te verhogen naar niveaus van 1995, en de forse Bitcoin-crash (−17% in 24 uur) suggereert dat risicobereidheid wereldwijd afneemt nu liquiditeit verkrapt.
-
+Europa zit in de tang van begrotingsstress: zowel België als Frankrijk worstelen met tekorten boven 5% bbp en zoeken wanhopig naar miljarden aan besparingen, terwijl Duitsland's industriële malaise de motor van het continent laat sputteren — een crisis die de euro naar zijn zevende verliesdag drukt. Aan de overkant van de Atlantische Oceaan schokt de eerste banenverlies in vijf maanden de markten, maar de Fed lijkt desondanks woensdag de rente te verhogen, een harde lijn die de dollar versterkt en de druk op opkomende markten en crypto opvoert. De quantum-computingschok die Bitcoin naar $40.700 duwde toont hoe fragiel digitale activa blijven — en hoe snel het sentiment kan omslaan wanneer Rusland tegelijkertijd zijn energiedata afschermt en China stabiliteit als mantra kiest. India en Turkije vormen de tegenstroom: beide pompen miljarden in technologie en infrastructuur (chips, AI, industriebeleid), maar doen dat bij een inflatie van respectievelijk 6% en 30%, wat de vraag oproept of groei-ambities houdbaar zijn wanneer de mondiale rente stijgt. Japan belichaamt het dilemma het scherpst: bedrijfsinvesteringen stijgen, maar de yen zakt door ¥160 en de Nikkei verloor bijna 3% in één sessie — een land dat tegelijkertijd groeit en barst onder het gewicht van de sterkste dollar in jaren.
 ---
