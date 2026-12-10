@@ -1,71 +1,80 @@
 # MIJN NIEUWSKRANT
-### Dinsdag 8 december 2026
+### Donderdag 10 december 2026
 ---
-# Nieuwsscan 2026-12-08
+# Nieuwsscan 10 december 2026
 
 ## 🇧🇪 België
-- **Begrotingsconclaaf in volle gang: vijf partijen zoeken €10 miljard** Premier **Bart De Wever** en de vijf coalitiepartijen begonnen maandag aan een meerdaags begrotingsconclaaf in Brussel, met als deadline **31 december**. Het kerngeschil blijft de **vermogensbelasting**: Vooruit eist deze om bezuinigingen op zorg en welzijn te compenseren, terwijl de Vlaamse liberalen en christendemocraten dit blokkeren. De Europese Commissie raamt het tekort op **5,2% bbp** in 2026 en **5,5%** in 2027, waarmee België tot de slechtste leerlingen van de eurozone behoort. (Brussels Morning / GSM Global News, 7-8 december 2026)
+- **Begrotingsonderhandelingen opnieuw mislukt: coalitie-De Wever wankelt** Nachtelijk overleg over de federale begroting 2027 is opnieuw zonder akkoord geëindigd. De vijfpartijencoalitie van **Bart De Wever** staat onder zware druk: **Vooruit** (Vlaamse socialisten) stelt twee harde voorwaarden en dreigt de stekker eruit te trekken. Een politicoloog noemde de regering eerder "**klinisch dood**". (VRT NWS, december 2026, https://www.vrt.be/vrtnws/en/2026/11/26/pm-de-wever_s-coalition-totters-on-the-brink)
 ---
 
 ## 🇳🇱 Nederland
-- **Minister Sjoerdsma naar Washington om ASML-wet te bestrijden** Handelsminister **Sjoerd Sjoerdsma** reist naar de VS om te lobbyen tegen de voorgestelde **Match Act**, die tot **10% van ASML's geraamde omzet** in 2028 kan kosten. Ondertussen verloor de **NSC** haar laatste Kamerzetel nadat europarlementariër Dirk Gotink de partij verliet, en kondigt oud-minister **Mona Keijzer** aan met haar nieuwe rechtse partij in alle provincies mee te doen aan de verkiezingen van maart. De inflatie daalde naar **3,4%**, dieselprijzen zakten **15%** in twaalf weken, en een **winterfonds van €193 miljoen** voor energierekeningen werd geopend. (NL Times / DutchNews.nl, 7-8 december 2026)
+- **Tweede Kamer stemt over begroting 2027 van bijna €517 miljard** De vijftien departementsbegrotingen van het minderheidskabinet worden naar verwachting woensdag goedgekeurd, met een totaal uitgavenniveau van **bijna €517 miljard**. Steunpartijen **Pro** en **Volt** sloten eerder afspraken over het verlagen van de energierekening. De economie groeide afgelopen kwartaal met **0,6%**. (NOS, december 2026, https://nos.nl/artikel/2643073-alle-begrotingen-minderheidskabinet-rond-nog-slag-om-de-beeldvorming)
 ---
 
 ## 🇹🇷 Turkije
-- **Turkije liquideert 122 probleemfondsen en scherpt kapitaalmarktregels aan** Minister van Financiën **Mehmet Şimşek** bevestigde dat Turkije **122 van 131** noodlijdende beleggingsfondsen met een totaalwaarde van **200 miljard lira** (€3,9 miljard) heeft afgewikkeld, zonder overheidsgeld. Na een scherpe beursval worden strengere kapitaalmarktregels voorbereid. De economie groeide in het derde kwartaal met **3,0%** (verwachting: 2,7%), maar de inflatie hangt rond **30%** en Şimşek waarschuwde dat de voltooiing van het economische hervormingsprogramma voorbij eind 2027 schuift. (Daily Sabah / Yeni Şafak, 7-8 december 2026)
+- **Centrale bank houdt rente op 36% tijdens laatste vergadering van 2026** De Turkse centrale bank liet de beleidsrente ongewijzigd op **36%**, verwijzend naar geopolitieke risico's. De **inflatie** daalde naar **30,1%** in november, maar blijft ver boven de doelstelling van **21%** eind 2027. Het parlement debatteert deze week over de begroting 2027, die mikt op **4,2% groei**. (Daily Sabah, 10 december 2026, https://www.dailysabah.com/business/economy/turkish-central-bank-keeps-key-rate-on-hold-at-last-meeting-in-2026)
 ---
 
 ## 🇫🇷 Frankrijk
-- **Frankrijk officieel in recessie; presidentsrace schudt obligatiemarkt op** INSEE bevestigde dat de Franse economie in het derde kwartaal met **0,2%** kromp, een neerwaartse bijstelling van de eerste raming van −0,1%. Het begrotingstekort voor 2026 wordt geschat op **5,5% bbp**. Lichtpuntje: de opmars van de pro-zakelijke burgemeester van Cannes **David Lisnard** in de peilingen voor de presidentsverkiezingen van **april-mei 2027** deed de Franse staatsobligaties herstellen. Premier **Lecornu** kondigde **€54 miljard** aan maatregelen aan om de begroting van 2027 te saneren. (Al Jazeera / Euronews / Bloomberg, november-december 2026)
+- **Premier Lecornu forceert begroting door parlement; moties van wantrouwen ingediend** Premier **Sébastien Lecornu** gebruikte artikel 49.3 van de grondwet om de sociale-zekerheidsbegroting 2027 zonder stemming aan te nemen. **Socialisten** en **LFI** dienden moties van wantrouwen in. Het **Rassemblement National** van **Marine Le Pen** houdt de boot af in ruil voor volledige indexering van pensioenen aan de inflatie. President **Macron** kondigde tegelijkertijd **acht nieuwe kernreactoren** aan. (France 24, 8–9 december 2026, https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote)
 ---
 
 ## 🇩🇪 Duitsland
-- **Fabrieksorders kelderen; coalitie worstelt met energiehervorming** Duitse fabrieksorders zakten onverwacht in oktober, een teken dat het industriële herstel nog broos is — hoewel de economie dankzij hogere overheidsuitgaven dit jaar op de **snelste groei sinds 2022** afstevent. Economieminister **Katherina Reiche** zei dat de onderhandelingen over de hervorming van **subsidies voor hernieuwbare energie** nog lopen. **Bosch** schrapt opnieuw **750 banen** door Aziatische concurrentie, en één op de acht banen valt nu in de lageloonklasse bij een minimumloon van **€13,90**. De pensioenhervorming is uitgesteld naar 2027. (The Local / Bloomberg, 7-8 december 2026)
+- **Bundestag neemt energiepakket aan; export krimpt fors** De Bundestag stemde op 10 december in met nieuwe netaansluitregels voor wind- en zonne-energie, gedragen door **CDU/CSU** en **SPD**. Tegelijkertijd daalden de **exportcijfers** in oktober met **2,1%** naar circa **€138 miljard**. De coalitie bereikte ook een akkoord over verlaging van de **elektriciteitsbelasting** voor huishoudens en een brandstofprijsplafond per januari. (Handelsblatt, 10 december 2026, https://www.handelsblatt.com/politik/deutschland/energie-energiepaket-nimmt-erste-huerde-bundestag-beschliesst-netzpaket/100276750.html)
 ---
 
 ## 🇷🇺 Rusland
-- **Oorlogseconomie begint te haperen: eerste industriële krimp in vijf jaar** De Russische economie groeide in het derde kwartaal met slechts **1,0%** op jaarbasis, een verdere vertraging ten opzichte van **1,3%** in het tweede kwartaal. Moskou waarschuwt voor de **eerste industriële krimp in vijf jaar**, terwijl militaire uitgaven civiele sectoren kannibaliseren. Het Kremlin zegt de **confrontatie met de NAVO economisch** aan te kunnen, maar voormalig minister van Financiën **Aleksej Koedrin** voorspelt een crisis in de oorlogseconomie binnen twee tot drie jaar. (Newsweek / Moscow Times / UA News, december 2026)
+- **Poetin houdt jaarlijkse persconferentie: economie 'stabiel', brandstoftekort 'niet kritiek'** President **Vladimir Poetin** claimde tijdens zijn eindejaarsshow op 10 december dat de Russische economie met circa **1%** groeit, bij een werkloosheid van **2,2%** en een verwachte inflatie van **7,7%**. Hij erkende een **brandstoftekort** maar noemde het niet-kritiek. Poetin steunde een vierde termijn voor centralebankpresident **Nabiullina**. (The Moscow Times / TASS, 10 december 2026, https://themoscowtimes.com/2026/12/10/putin-holds-year-end-press-conference-and-call-in-show-follow-live-a812494)
 ---
 
 ## 🇬🇧 Verenigd Koninkrijk
-- **Groeiraming omhoog, maar hardnekkige inflatie dreigt met renteverhoging** De OESO verhoogde de Britse groeiraming, maar vicegouverneur van de Bank of England **Catherine Mann** waarschuwde voor **aanhoudende inflatie** en hintte op verdere renteverhogingen. Voedselprijzen duwden de **winkelprijs-inflatie naar een 33-maandenhoogte**. De huizenmarkt stokt: circa **100.000 kopers** stelden verhuisplannen uit, en de bouwsector stevent af op zijn **slechtste jaar in decennia**. Een apart rapport schat dat AI de Britse economie tegen 2030 met **£50 miljard** kan stimuleren. (Bloomberg / BBC / BRC, december 2026)
+- **EU-resetdeal van premier Burnham passeert eerste test in Lagerhuis** De 'Cutting Costs Bill' van premier **Andy Burnham** om de handelsrelatie met de EU te herstellen passeerde op 7 december de eerste stemming in het **House of Commons**. De regering schat de economische winst op **£17 miljard per jaar tegen 2040**. **Reform UK** en de **Conservatieven** spreken van "verraad"; de **Liberal Democrats** willen juist verder gaan en terugkeren naar de interne markt. (ITV News, 7 december 2026, https://www.itv.com/news/2026-12-07/burnham-urges-all-mps-to-back-eu-deals-and-draw-line-under-drift-and-division)
 ---
 
 ## 🇺🇸 Verenigde Staten
-- **Fed begint tweedaagse vergadering; renteverhoging van 25 basispunten verwacht** De Federal Reserve opent vandaag haar beleidsvergadering van **8-9 december**, waarbij breed wordt verwacht dat voorzitter **Kevin Warsh** de rente met **0,25 procentpunt** verhoogt naar **4,00-4,25%**. Dit ondanks het onverwachte **verlies van 6.000 banen** in november — de eerste banenkrimp sinds juli. De inflatie bedraagt **3,8%**, bijna het dubbele van het Fed-doel, terwijl het bbp in het derde kwartaal met **4,3%** op jaarbasis groeide. President **Trump** beweerde dat Warsh hem op 3 december belde om de economie te prijzen. (CNBC / Yahoo Finance / TLDRNews, 7-8 december 2026)
+- **Fed verhoogt rente naar 4,00–4,25% ondanks woede Trump** De **Federal Reserve** verhoogde unaniem de beleidsrente met **25 basispunten** en signaleerde nog eens **50 basispunten** aan verhogingen in 2027. President **Donald Trump** beschuldigde de Fed ervan "de economie te willen doden". De **AI-index van Bloomberg** is **21%** gedaald sinds de piek in oktober; senator **Elizabeth Warren** dringt aan op strengere AI-regulering. (Bloomberg, 9–10 december 2026, https://www.bloomberg.com/news/newsletters/2026-12-09/fed-defies-trump-with-rate-hike-signals-more-ahead)
 ---
 
 ## 🇮🇳 India
-- **India passeert Japan als vierde economie ter wereld; buitenlandse instroom recordhoog** India is officieel de **op drie na grootste economie** ter wereld. De RBI hield de beleidsrente op **6%** na de verhoging van vorige week, terwijl buitenlandse investeerders in november een record van **$17 miljard** in Indiase aandelen pompten. De economie groeide in het tweede kwartaal van FY2026-27 met **7,9%** en Citi schat dat een verschuiving van 1 procentpunt in mondiale fondsenallocaties nog eens **$12 miljard** aan instroom kan opleveren. (Bloomberg / 1MinuteNews, december 2026)
+- **RBI verhoogt repo rate met 50 basispunten naar 6,00%** De **Reserve Bank of India** verhoogde op 4 december de beleidsrente met **50 basispunten** naar **6,00%**, na een stijging van 25 basispunten in oktober. Het besluit viel met **5 tegen 1** stemmen, onder verwijzing naar **brede inflatiedruk** ondanks verbeterde groeivooruitzichten. De volgende beleidsvergadering staat gepland voor **3–5 februari 2027**. (RBI / Business Standard, 4 december 2026, https://www.business-standard.com/s/2gBUiVV)
 ---
 
 ## 🇨🇳 China
-- **Handelsoverschot bereikt record $1,16 biljoen; export +30% in november** China's handelsoverschot over de eerste elf maanden bereikte een record van **$1,16 biljoen**, aangejaagd door AI-gerelateerde export. November-export steeg **30%** en import **42%** op jaarbasis, terwijl de ruw-olieaankopen fors toenamen. De binnenlandse vraag blijft echter zwak: vastgoedinvesteringen dalen verder en fabrieksactiviteit zit in contractie. De economie groeide **4,6%** in de eerste drie kwartalen en ligt op koers voor het **4,5-5,0% groeidoel**. Beleggers wachten op de **Central Economic Work Conference** deze maand voor beleidssignalen over 2027. (Reuters / Caixin / Investing Live, 7-8 december 2026)
+- **Centraal Economisch Werkoverleg zet binnenlandse vraag centraal voor 2027** Chinese leiders sloten op 10 december een tweedaagse **Central Economic Work Conference** af met als topprioriteit het **stimuleren van de binnenlandse vraag**. Het bbp groeide **4,6%** in de eerste drie kwartalen — aan de onderkant van de doelstelling van **4,5–5%**. De **export** steeg in november met **30,2%** j-o-j, terwijl het handelsoverschot over elf maanden **US$1,16 biljoen** bereikte. Shanghai-partijchef **Chen Jining** wordt onderzocht wegens corruptie. (SCMP, 10 december 2026, https://www.scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting)
 ---
 
 ## 🇯🇵 Japan
-- **Economie krimpt harder dan verwacht; yen op 160,50 per dollar** De Japanse economie kromp in het derde kwartaal met **0,8% op jaarbasis**, fors slechter dan de eerste raming van −0,1%. De yen verzwakte tot **¥160,50** per dollar, het zwakste niveau sinds juli. Minister van Financiën **Satsuki Katayama** zei dat Tokio klaarstaat om "kordaat" in te grijpen op de valutamarkt, maar een telefoontje met de Amerikaanse minister **Scott Bessent** leverde geen concrete stappen op. De **Bank of Japan** wordt nog steeds verwacht de rente te verhogen op **17-18 december**, al remmen sommige analisten de verwachtingen na de krimp. (Japan Times / Bloomberg / FXStreet, 5-8 december 2026)
+- **Yen zakt naar laagste punt sinds juli na Fed-renteverhoging; economie krimpt sterker dan verwacht** De yen daalde naar **¥161,68 per dollar** op 10 december, het zwakste niveau sinds juli, na de Amerikaanse renteverhoging. Herziene bbp-cijfers tonen een krimp van **0,8% op jaarbasis** in het derde kwartaal — veel slechter dan de eerste schatting van -0,1%. De markt prijst met **93% waarschijnlijkheid** een renteverhoging van de **Bank of Japan** in. (The Japan Times, 10 december 2026, https://www.japantimes.co.jp/business/2026/12/10/yen-slumps-july-level/)
 ---
 
-## 📊 Marktoverzicht
-*Koersen di 8 dec (intraday/opening) & crypto ochtend 8 dec*
+---
 
-| Instrument | Koers | Δ |
-|---|---|---|
-| **Bitcoin (BTC)** | $47.500 | ▲ +1,6% herstel na weekenddip |
-| **Ethereum (ETH)** | $1.440 | ≈ stabiel, −35% in een maand |
-| **Goud** | $3.776/oz | ▼ −0,1%, rust voor Fed-besluit |
-| **Brent** | $90,20/vat | ≈ terugval onder $90, Iran-signalen |
-| **EUR/USD** | 1,085 | ▲ dollar verzwakt licht vóór Fed |
-| **S&P 500** | 7.228 | ▲ +0,2%, chiprebond na tweedaagse dip |
-| **AEX** | 1.120 | ▲ +0,2%, meeliften op Europees herstel |
-| **DAX** | 25.940 | ▲ +0,5%, techwaarden herstellen |
-| **Nikkei 225** | 60.012 | ▲ +0,7%, herstel na AI-uitverkoop |
+## 📊 Marktoverzicht — 10 december 2026
 
-> **Sentiment:** Markten draaien voorzichtig positief na twee sessies van techverliezen. Alle ogen op het **Fed-rentebesluit woensdag** (verwacht: +25bp naar 4,00-4,25%) en de **Chinese Central Economic Work Conference** deze maand. De **Fear & Greed Index** blijft in "angst"-territorium door crypto-onzekerheid.
+| Markt | Koers | Beweging |
+|-------|-------|----------|
+| **Bitcoin (BTC)** | ~$50.500 | -14% deze maand; -46% j-o-j |
+| **Ethereum (ETH)** | ~$2.100 | Fors lager dan $2.232 eind okt |
+| **Goud** | $3.770 /oz | -1,7% na Fed-besluit |
+| **Brent** | $89,44 /vat | Onder $90, laagste in weken |
+| **EUR/USD** | 1,0866 | Zwak; dollar sterk na Fed-hike |
+| **S&P 500** | 7.258 | -0,2% voor CPI-rapport |
+| **AEX** | ~1.061 | Stabiel rond 1.060–1.100 |
+| **DAX** | 25.877 | -0,4% |
+| **Nikkei 225** | 59.814 | +0,8%; yen op 161,68/$ |
+
+*Bronnen: Yahoo Finance, CoinDesk, Trading Economics, Longbridge, Euronext. Koersen zijn indicatief rond sluiting 9–10 dec.*
+
 ---
 
 ## 🔗 De Grote Lijnen
 
-Het begrotingsseizoen verscheurt Europa's bestuurskamers: België zoekt €10 miljard in een conclaaf met een oudejaarsdatum als guillotine, Frankrijk glijdt de recessie in met een tekort van 5,5% bbp, en Duitsland ziet zijn fabrieksorders kelderen ondanks de snelste groei in jaren — drie variaties op hetzelfde thema van een continent dat spaart terwijl de economie verzwakt. Aan de andere kant van de Atlantische Oceaan begint de Fed vandaag aan een vergadering die de rente naar 4,25% zal tillen, de sterkste dollar in jaren consoliderend en daarmee de yen naar ¥160 duwend en Japans krimp van −0,8% pijnlijker makend. China biedt het tegenverhaal: een recordhandelsoverschot van $1,16 biljoen maskeert een binnenlandse vraag die niet wil aantrekken, een paradox die tientallen landen ertoe aanzet antidumpingmaatregelen te nemen terwijl ze tegelijkertijd afhankelijk zijn van goedkope Chinese import. India vormt het helderste lichtpunt — de vierde economie ter wereld, $17 miljard aan buitenlandse instroom — maar zelfs daar hangt de vraag boven de markt of groei van 7,9% houdbaar is wanneer de mondiale rente stijgt en de Russische oorlogseconomie, die nu al krimpt op industrieel niveau, het geopolitieke speelveld onvoorspelbaar houdt.
+**Begrotingsseizoen onder monetaire druk.** Van Brussel tot Delhi draait december 2026 om dezelfde spanning: regeringen proberen begrotingen voor 2027 rond te krijgen terwijl centrale banken de rente verhogen of hoog houden. De Fed (+25 bp), de RBI (+50 bp) en de Turkse centrale bank (36% ongewijzigd) dwingen overheden tot pijnlijke keuzes — Frankrijk grijpt zelfs naar artikel 49.3 om de begroting zonder stemming door te drukken. De dollar profiteert en drukt de yen naar ¥161,68, terwijl de euro onder 1,09 zakt.
+
+**Protectionisme vs. toenadering.** Het VK zet met de 'Cutting Costs Bill' juist een stap terug richting de EU, terwijl China's recordhandelsoverschot van $1,16 biljoen de westerse roep om handelsbarrières versterkt. Duitsland — zwaar getroffen met -2,1% exportdaling — reageert met een energiepakket dat de industrie moet ontlasten.
+
+**Crypto en AI onder druk.** Bitcoin is dit jaar bijna gehalveerd en de Bloomberg AI-index daalde 21% sinds oktober. De combinatie van hogere rentes en strengere reguleringsdruk (Warren in de VS) raakt speculatieve activa het hardst, terwijl de reële economie — van Poetins gestagneerde Rusland tot Japans krimpende bbp — evenmin overtuigt.
+
 ---
+
+*Samengesteld op 10 december 2026.*
