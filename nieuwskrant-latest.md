@@ -45,7 +45,6 @@
 - **Premier Takaichi en VK-premier Burnham bevestigen GCAP-gevechtsvliegtuigproject** Premier **Sanae Takaichi** en de Britse premier **Andy Burnham** herbevestigden hun steun voor het **GCAP next-generation gevechtsvliegtuigprogramma** met Italië, in een ontmoeting op de G20-top in Miami. Takaichi uitte ook zorgen bij **EU-voorzitter Von der Leyen** over de Europese **Industrial Accelerator Act**, die Japanse voertuigen zou kunnen uitsluiten. De **yen** verzwakte voorbij **¥160 per dollar**. (Japan Times, 15 december 2026, https://japantimes.co.jp/news/2026/12/15/japan/politics/japan-pm-takaichi-uk-meet-fighter-development)
 ---
 
----
 ## 📊 Marktoverzicht (15 december 2026)
 
 | Markt | Koers | Verandering |
