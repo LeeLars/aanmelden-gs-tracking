@@ -51,17 +51,17 @@
 
 | Instrument | Koers | Verandering |
 |---|---|---|
-| **BTC** | $44.442 | -2,6% (dag) |
-| **ETH** | ~$2.232 | (laatst bevestigd eind okt) |
-| **Goud** | $3.670/oz | -1,0% |
-| **Brent** | $88,82/vat | +3,1% |
-| **EUR/USD** | 1,0716 | -0,3% |
-| **S&P 500** | ~7.130 | +0,7% ytd |
-| **AEX** | 1.104 | +0,2% |
-| **DAX** | 25.276 | +0,4% |
-| **Nikkei** | 59.766 | +3,0% |
+| **BTC** | $44.442 | ▼ –2,6% (dag) |
+| **ETH** | $1.444 | ▲ +4,3% (dag) |
+| **Goud** | $3.670/oz | ≈ –1,0% |
+| **Brent** | $88,82/vat | ▲ +3,1% |
+| **EUR/USD** | 1,0716 | ▼ –0,3% |
+| **S&P 500** | ~7.130 | ▲ +0,7% ytd |
+| **AEX** | 1.104 | ▲ +0,2% |
+| **DAX** | 25.276 | ▲ +0,4% |
+| **Nikkei** | 59.766 | ▲ +3,0% |
 
-*Crypto onder druk door sterke dollar en renteverhogingen; Nikkei profiteert van techrebound na Wall Street-rally; Brent stijgt door geopolitieke spanningen.*
+*Bronnen: Fortune, CNBC, Trading Economics, Kitco, Saxo, Longbridge. Koersen ochtend/middag 18 dec UTC; crypto intraday.*
 ---
 
 ## 🔗 De Grote Lijnen
@@ -74,3 +74,4 @@
 
 **Technologische soevereiniteit als nieuw wapen.** Turkije investeert $30 miljard in chips en AI, China dringt aan op techgovernance, en de VS gebruiken chipexport als diplomatiek wisselgeld. De race om technologische onafhankelijkheid versnelt, met halfgeleiders als het nieuwe olie.
 ---
+*Samengesteld op 18 december 2026.*
