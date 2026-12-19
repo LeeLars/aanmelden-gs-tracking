@@ -1,77 +1,75 @@
 # MIJN NIEUWSKRANT
-### Vrijdag 18 december 2026
+### Zaterdag 19 december 2026
 ---
-# Nieuwskrant Scan A — 2026-12-16
+# Nieuwskrant Scan A — 2026-12-19
 
 ## 🇧🇪 België
-- **Val federale regering na mislukte begrotingsonderhandelingen** De federale regering-De Wever is gevallen na wekenlange begrotingscrisis. Coalitiepartner **Vooruit** eiste behoud van de gezondheidsindex en een miljonairstaks; oppositiepartijen eisen duidelijkheid van De Wever. Bankenfederatie **Febelfin** waarschuwt dat België zich geen langdurige politieke verlamming kan veroorloven, terwijl de rente op Belgische staatsschuld stijgt. (VRT NWS, 16 december 2026, https://www.vrt.be/vrtnws/nl/liveblog/geen-de-wever-in-kamer-vandaag-meerderheid-en-anders-stemmen-vo~1796023339820)
+- **Premier De Wever neemt ontslag na vastgelopen begrotingsonderhandelingen** De Belgische premier Bart De Wever is op **12 december** afgetreden nadat de coalitie er niet in slaagde overeenstemming te bereiken over **€10 miljard** aan besparingen voor de begroting 2027. Coalitiepartner **Vooruit** eiste behoud van de index-koppeling en een vermogensbelasting; werkgeversorganisatie Voka waarschuwde voor politieke verlamming. (VRT NWS, 19 dec 2026, https://www.vrt.be/vrtnws/nl/liveblog/kans-op-een-doorstart-van-regering-wordt-kleiner-met-de-dag-z~1796023339820/)
 ---
 
 ## 🇳🇱 Nederland
-- **EU bereikt akkoord over digitale euro, beschikbaar vanaf 2029** De Europese Unie heeft een akkoord bereikt over de invoering van een **digitale euro**, die vanaf **2029** beschikbaar wordt voor burgers. In binnenlandse politiek zijn alle **vijftien begrotingen** van het minderheidskabinet voor 2027 goedgekeurd door de Tweede Kamer, na maanden van coalitiecrisis waarbij VVD-leider Yesilgöz dreigde op te stappen. (NOS, 16 december 2026, https://nos.nl/nieuws/economie)
+- **Kamer keurt begrotingen minderheidskabinet goed, DNB verhoogt groeiverwachting** Het parlement heeft **14 van 15** departementsbegrotingen voor 2027 aangenomen; alleen landbouw volgt nog. De Nederlandsche Bank verwacht nu **1,8% groei** in 2026, een vol procentpunt boven de eerdere raming. VVD-leider **Yesilgöz** noemde het minderheidskabinet-Jetten een "mislukt experiment." (NOS, dec 2026, https://nos.nl/artikel/2643208-kamer-stemt-in-met-begrotingen-minderheidskabinet-alleen-landbouw-volgt-nog)
 ---
 
 ## 🇹🇷 Turkije
-- **Turkije lanceert BİLGE-familie van Turkstalige AI-modellen** Minister van Industrie en Technologie **Mehmet Fatih Kacır** presenteerde op 11 december de **BİLGE AI-modellen**, die ontwikkelaars op eigen systemen kunnen draaien. Turkije plant daarnaast **$30 miljard** aan incentives voor chips, batterijen, AI en robotica tot 2030, en wil datacapaciteit verviervoudigen van **250 MW naar 1 GW**. (Daily Sabah, 16 december 2026, https://www.dailysabah.com/business/economy/turkiye-plans-over-30b-chip-battery-ai-incentives-by-2030)
+- **Turkije lanceert BİLGE-familie van Turkstalige AI-modellen** Op **11 december** presenteerde Turkije de **BİLGE**-reeks grote-taalmodellen, specifiek getraind op het Turks. Minister van Financiën **Mehmet Şimşek** maakte tegelijk bekend dat het defensiebudget voor 2027 met **229%** stijgt. De centrale bank meldt dat de onderliggende inflatie blijft dalen. (Daily Sabah / Hürriyet Daily News, dec 2026, https://www.hurriyetdailynews.com/turkiye-plans-new-incentives-to-support-domestic-tech-industry-in-2027-230544)
 ---
 
 ## 🇫🇷 Frankrijk
-- **Premier Lecornu overleeft moties van wantrouwen bij begrotingsmarathon** Premier **Sébastien Lecornu** zet **artikel 49.3** in om de begroting voor 2027 zonder stemming door het parlement te drukken. Hij overleefde maandag twee moties van wantrouwen dankzij steun van **Rassemblement National**, dat in ruil een belastingvrijstelling op pensioenen eist. De Franse staatsschuld bedraagt circa **120% van het bbp**. (France 24, 14-16 december 2026, https://www.france24.com/en/france/20261214-french-pm-survives-dual-no-confidence-votes-over-proposed-budget-plan)
+- **Frans parlement keurt begroting 2027 goed na overleven moties van wantrouwen** Premier **Sébastien Lecornu** overleefde op **18 december** vier moties van wantrouwen en kreeg de volledige begroting 2027 door het parlement. Het tekort daalt daarmee naar een geraamde **5%** van het bbp. Dure concessies aan **Rassemblement National** waren nodig; in april-mei 2027 volgen presidentsverkiezingen. (France 24, 18 dec 2026, https://www.france24.com/en/france/20261218-french-government-passes-2027-budget-after-surviving-all-no-confidence-votes)
 ---
 
 ## 🇩🇪 Duitsland
-- **Duitse economie zakt naar viermaandsdieptepunt in december** De inkoopmanagersindex voor de private sector daalde van **55,9 naar 53,1 punten** in december, scherper dan verwacht door economen. De **DAX** sloot **0,9%** lager op 25.142 punten. Ondertussen bereikten **Union en SPD** een akkoord over verlaging van de **elektriciteitsbelasting** en een **brandstofprijsplafond** per 1 januari. (Handelsblatt, 16 december 2026, https://www.handelsblatt.com/politik/konjunktur/konjunktur-deutsche-wirtschaft-sinkt-auf-viermonatstief/100278221.html)
+- **Bundesbank verwacht aanhoudende groei, maar waarschuwt voor hoge inflatie** De Bundesbank raamt **1,1% groei** voor 2027, maar wijst op aanhoudend hoge inflatie door gestegen energieprijzen. De Bundesrat keurde in zijn laatste zitting een **brandstofprijsplafond** (per 6 januari), verlaging van de stroombelasting en een opt-outsysteem voor orgaandonatie goed. De PMI daalde naar **53,1** punten — een viermaandsdieptepunt. (Handelsblatt, dec 2026, https://www.handelsblatt.com/politik/konjunktur/konjunkturprognose-bundesbank-sieht-anhaltenden-aufschwung-und-hohe-inflation/100278953.html)
 ---
 
 ## 🇷🇺 Rusland
-- **Rusland en Oekraïne voeren grootste krijgsgevangenenruil uit** Rusland en Oekraïne zijn begonnen aan hun **grootste gevangenenruil** sinds het begin van het conflict: in totaal keren **3.404 krijgsgevangenen** terug voor de feestdagen. Amerikaanse gezanten **Jared Kushner** en **Steve Witkoff** waren in Belarus om toezicht te houden. Het begrotingstekort voor 2026 valt mee op **2,7%**, onder de eerder geraamde 3,2%. (TASS, 16 december 2026, https://tass.com/pressreview/2235939)
+- **Poetin: werkloosheid op laagterecord van 2,2%, Sarmat-ICBM operationeel** President Poetin meldde bij de Raad voor Strategische Ontwikkeling dat de werkloosheid is gedaald naar **2,2%** en de jeugdwerkloosheid rond **5%** ligt. De Russische wapenexport overtrof **$12,5 miljard** in 2026. Poetin bevestigde tevens dat het **Sarmat**-raketsysteem gevechtsgereed is. (TASS, 18 dec 2026, https://tass.com/politics/2238105)
 ---
 
 ## 🇬🇧 Verenigd Koninkrijk
-- **Bank of England verwacht rente te verhogen naar 4,25% op 17 december** De **Bank of England** besluit woensdag over een verwachte renteverhoging van **4% naar 4,25%**, na de verhoging in november met een 8-1 stemming. De Britse economie groeide **2,1%** op jaarbasis tot september, maar inflatie steeg naar **3,7%** in november. Analisten verwachten dat dit mogelijk de laatste verhoging van deze cyclus is. (RSM/Bank of England, december 2026, https://www.bankofengland.co.uk/monetary-policy-report/2026/November-2026)
+- **Bank of England verhoogt rente naar verwachting tot 4,25% ondanks groeivertraging** De Britse economie groeit naar schatting **1,5%** in 2026, sterker dan verwacht ondanks de energieschok. De Bank of England wordt breed verwacht de rente op 17 december te verhogen naar **4,25%**. KPMG raamt **1,3% groei** voor 2027; de CPI-inflatie stond in november op **3,7%**. (KPMG UK Economic Outlook / RSM, dec 2026, https://www.rsmuk.com/insights/economic-voice/what-can-the-uk-economy-expect-in-2027)
 ---
 
 ## 🇺🇸 Verenigde Staten
-- **Trump belooft Xi meer chipexport bij G20-diner in Florida** Na de G20-top in Miami hielden **Trump en Xi Jinping** een privédiner, waarbij Trump volgens de Chinese lezing bereid was meer **halfgeleiders** naar China te exporteren. De twee leiders bespraken ook mogelijke **AI-veiligheidsafspraken**. Op de beurs stegen techfondsen: **Nasdaq 100-futures +1,4%**, en OpenAI overweegt deze week een **beursgang** aan te vragen. (Bloomberg, 16 december 2026, https://bloomberg.com/news/articles/2026-12-16/china-says-trump-vowed-to-cooperate-on-chips-during-xi-dinner)
+- **Canada en VS 'bijna akkoord' over tariefsdeal; Congres overstemt veto Epstein-wet** Premier **Mark Carney** verklaarde op 18 december dat Canada en de VS "er bijna zijn" over een nieuw tariefakkoord. Trump gebruikte zijn veto tegen de Epstein-dossierswet, maar het **Congres overstemde** dit — een zeldzame afwijzing door Republikeinen. Handelsminister **Lutnick** en minister van Financiën **Bessent** bekvechten over exportcontroles op Nvidia-chips naar China. (Bloomberg, 18 dec 2026, https://www.bloomberg.com/news/articles/2026-12-18/canada-us-almost-there-on-tariff-deal-carney-tells-cbc)
 ---
 
 ## 🇮🇳 India
-- **India en VS tekenen handelsdeal van $500 miljard op G20** President **Trump** kondigde op de G20-top een handelsakkoord met India aan: India koopt voor **$500 miljard** aan Amerikaanse energieproducten, vliegtuigen, technologie en steenkool over **5 jaar**. Details over de exacte voorwaarden ontbreken nog. Daarnaast investeert **Citigroup $2,4 miljard** om activiteiten in India uit te breiden. (Bloomberg, 14 december 2026, https://www.bloomberg.com/news/articles/2026-12-14/trump-tells-g20-leaders-he-ll-sign-trade-agreement-with-india)
+- **RBI verhoogt reporente met 50 basispunten naar 6% na inflatiedoorbraak** De Reserve Bank of India verhoogde de beleidsrente op **4 december** naar **6%**, de sterkste verhoging in twee jaar, nadat de CPI-inflatie in oktober opliep naar **6,1%** — boven de bovengrens van het tolerantiekader. Governor **Sanjay Malhotra** handhaafde een "calibrated tightening"-koers. De wintersessie van het parlement begint **21 december**. (Moneylife / Deccan Herald, 4 dec 2026, https://www.moneylife.in/article/rbi-raises-repo-rate-by-50bps-to-6-percentage-retains-calibrated-tightening-stance/82355.html)
 ---
 
 ## 🇨🇳 China
-- **Xi dringt bij G20 aan op wereldwijde AI-veiligheidsregels** President **Xi Jinping** riep G20-leden op om risico's van AI en opkomende technologieën te beheersen en kondigde een nieuw **gezamenlijk onderzoekscentrum voor tech-governance** aan. Trump wees mondiale AI-regels juist af en gaf de voorkeur aan bilaterale VS-China-afspraken. Op economisch vlak steeg de **industriële productie 4,6%** jaar-op-jaar in november, maar daalden **vaste investeringen 8,9%**. (SCMP/Caixin Global, 15-16 december 2026, https://caixinglobal.com/2026-12-15/xi-urges-g-20-to-contain-financial-technology-risks-102515508.html)
+- **Wang Yi pleit voor gezamenlijke AI-guardrails bij oprichting WAICO** Minister van Buitenlandse Zaken **Wang Yi** riep op tot internationale AI-veiligheidsafspraken tijdens de eerste plenaire vergadering van de **World Artificial Intelligence Cooperation Organisation** (WAICO) in Shanghai. Critici vrezen dat het orgaan dient om gelijkgestemde landen te mobiliseren tegenover Washington. China verlengt ook antidumpingrechten op synthetisch rubber uit de **VS, EU en Zuid-Korea** met vijf jaar. (SCMP, 19 dec 2026, https://www.scmp.com/news/china/diplomacy/article/3378722/wang-yi-calls-joint-ai-guard-rails-china-led-body-holds-first-plenary-session)
 ---
 
 ## 🇯🇵 Japan
-- **Japans handelstekort groeit naar ¥1,22 biljoen in november** Het handelstekort van Japan liep in november op tot **¥1,22 biljoen** doordat gestegen **olie-importkosten** de exportgroei tenietdeden. De **yen** verzwakte voorbij ¥162 per dollar. De **Bank of Japan** wordt vrijdag verwacht de rente te verhogen naar **1,5%**, het hoogste niveau in **31 jaar**. Premier **Takaichi** besprak op de G20 met Trump de Japanse defensieplannen. (Japan Times, 16 december 2026, https://www.japantimes.co.jp/business/2026/12/16/economy/trade-deficit-november/)
+- **Bank of Japan verhoogt rente naar 1,5% — meeste verhogingen in één jaar sinds 1989** De BoJ verhoogde op **18 december** de beleidsrente naar **1,5%**, de derde verhoging dit jaar om inflatie en yenzwakte te bestrijden. Governor **Ueda** noemde loonontwikkeling en de geplande btw-verlaging als sleutelfactoren voor 2027. De export steeg voor de **15e maand op rij** dankzij chipvraag, maar het handelstekort houdt al zeven maanden aan. (Nikkei Asia / Japan Times, 19 dec 2026, https://asia.nikkei.com/economy/bank-of-japan/boj-raises-rates-to-1.5-most-hikes-in-a-single-year-since-1989)
 ---
 
-## 📊 Marktoverzicht (18 december 2026)
+## 📊 Marktoverzicht (slotkoersen vr 18 december)
 
 | Instrument | Koers | Verandering |
 |---|---|---|
-| **BTC** | $44.442 | ▼ –2,6% (dag) |
-| **ETH** | $1.444 | ▲ +4,3% (dag) |
-| **Goud** | $3.670/oz | ≈ –1,0% |
-| **Brent** | $88,82/vat | ▲ +3,1% |
-| **EUR/USD** | 1,0716 | ▼ –0,3% |
-| **S&P 500** | ~7.130 | ▲ +0,7% ytd |
-| **AEX** | 1.104 | ▲ +0,2% |
-| **DAX** | 25.276 | ▲ +0,4% |
-| **Nikkei** | 59.766 | ▲ +3,0% |
+| Bitcoin (BTC) | $44.442 | -2,6% |
+| Ethereum (ETH) | $1.428 | +3,8% |
+| Goud | $3.641/oz | -1,0% |
+| Brent | $90,50/vat | +0,9% |
+| EUR/USD | 1,069 | -0,5% |
+| S&P 500 | 7.301 | +1,5% |
+| AEX | 1.114 | +0,8% |
+| DAX | 25.465 | +0,6% |
+| Nikkei 225 | 60.482 | +1,2% |
 
-*Bronnen: Fortune, CNBC, Trading Economics, Kitco, Saxo, Longbridge. Koersen ochtend/middag 18 dec UTC; crypto intraday.*
 ---
 
 ## 🔗 De Grote Lijnen
 
-**Begrotingscrises als Europese epidemie.** Van Brussel tot Parijs worstelen regeringen met de rekening: België verloor zijn regering over de begroting, Frankrijk moest artikel 49.3 inzetten, en Duitsland compenseerde economische krimp met noodmaatregelen rond energieprijzen. De rode draad is dat hogere rentes en stijgende energiekosten overal het begrotingsevenwicht onder druk zetten.
+Centrale banken staan deze week centraal: de Bank of Japan verhoogde de rente naar 1,5% — het hoogste tempo sinds 1989 — terwijl de RBI in India verrassend stevig ingreep met 50 basispunten, en de Bank of England naar verwachting volgde. De monetaire verkrapping drukt crypto (BTC -2,6%) maar stuwt de yen en houdt goud onder druk.
 
-**De G20 als diplomatiek schaakbord.** Trump speelde in Miami meerdere partijen tegelijk — een chipsdeal met Xi, een megahandelsovereenkomst met India — terwijl Xi juist inzette op multilaterale AI-regels. De spanning tussen bilateralisme en multilateralisme definieert steeds meer hoe technologie en handel wereldwijd worden gereguleerd.
+Politiek gezien worstelen begrotingen overal: Frankrijk kreeg na vier moties van wantrouwen zijn begroting erdoor, Nederland stemde in met veertien van vijftien departementsbegrotingen, en België zit juist zonder regering na het aftreden van De Wever over een begrotingsimpasse van €10 miljard. De rode draad is dat overheden overal pijnlijke keuzes moeten maken tussen bezuinigen en sociaal draagvlak.
 
-**Centrale banken in verkrappingsmodus.** De Bank of England, Bank of Japan en de Fed verhogen allen de rente, elk vanuit hun eigen inflatiedilemma. Dit drukt crypto fors (BTC -28% in december), duwt de yen voorbij ¥162, en houdt de euro zwak rond 1,07. De mondiale liquiditeitskraan gaat verder dicht.
+Op het geopolitieke vlak valt de tegenstelling op tussen de VS-Canada tariefsdeal die bijna rond is en de groeiende technologische rivaliteit: China lanceert met WAICO een eigen AI-governanceblok als tegenwicht tegen Washington, terwijl Turkije met BİLGE eigen taalmodellen presenteert. Rusland benadrukt zijn militaire slagkracht (Sarmat operationeel, $12,5 mrd wapenexport) maar kampt met een oververhitte arbeidsmarkt van 2,2% werkloosheid die de oorlogseconomie onder druk zet.
 
-**Technologische soevereiniteit als nieuw wapen.** Turkije investeert $30 miljard in chips en AI, China dringt aan op techgovernance, en de VS gebruiken chipexport als diplomatiek wisselgeld. De race om technologische onafhankelijkheid versnelt, met halfgeleiders als het nieuwe olie.
 ---
-*Samengesteld op 18 december 2026.*
+*Samengesteld op zaterdag 19 december 2026*
