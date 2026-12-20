@@ -51,7 +51,7 @@
 
 | Markt | Koers | Δ week |
 |---|---|---|
-| **Bitcoin** | ~$47.000 | — |
+| **Bitcoin** | ~$47.000 | +5,8% |
 | **Ethereum** | ~$2.300 | — |
 | **Goud** | $3.657/oz | -1,0% |
 | **Brent** | $90,02/vat | -0,5% |
@@ -68,4 +68,6 @@
 ## 🔗 De Grote Lijnen
 
 Het dominante thema van de week is de **wereldwijde renteverscherping**: de Fed, de ECB en de Bank of Japan verhoogden alle drie hun rente, wat de markten onder druk zet en de euro verzwakt tegenover de dollar. Tegelijk worstelen regeringen van Parijs tot Ankara met **begrotingsdiscipline** — Frankrijk duwde zijn begroting er met artikel 49.3 doorheen, België raakt verlamd door de staatshervorming, en Turkije belooft monetaire strakheid terwijl het defensiebudget explodeert. De **geopolitieke onrust** blijft sluimeren: Rusland zoekt via het Vaticaan diplomatieke kanalen terwijl het tegelijkertijd militaire capaciteit opbouwt, en het Congres trotseerde Trump over de Epstein-dossiers — een signaal dat de checks-and-balances in de VS nog functioneren. Op de grondstoffenmarkten houdt **olie** stand rond $90 door aanhoudende spanningen, terwijl **goud** licht terugvalt nu de rente stijgt. Japan en de EU zoeken via handelsakkoorden stabiliteit in een wereld die steeds meer fragmenteert.
+
 ---
+*Samengesteld op zondag 20 december 2026*
