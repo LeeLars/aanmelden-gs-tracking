@@ -1,5 +1,5 @@
 # MIJN NIEUWSKRANT
-### Zondag 20 december 2026
+### Maandag 21 december 2026
 ---
 # Nieuwskrant Scan A — 2026-12-20
 
@@ -47,27 +47,28 @@
 - **Japan verhoogt tariefvrij staalquotum voor EU met 10%** Japan en de EU bereikten een akkoord om het tariefvrije staalquotum te verhogen van **798.000** naar **891.000 ton** per jaar, ingaande **1 januari 2027**. De **Bank of Japan** verhoogde de rente eerder deze week naar **1,5%** — de derde verhoging dit jaar. De yen verzwakte voorbij **¥160**. (Japan Times, 20 dec 2026, https://japantimes.co.jp/business/2026/12/20/japan-eu-tariff-free-quota-agreement)
 ---
 
-## 📊 Marktoverzicht (slotkoersen vr 18 dec / weekend 20 dec)
+## 📊 Marktoverzicht (slotkoersen 18 dec / weekend 20-21 dec)
 
-| Markt | Koers | Δ week |
+| Instrument | Koers | Richting |
 |---|---|---|
-| **Bitcoin** | ~$47.000 | +5,8% |
-| **Ethereum** | ~$2.300 | — |
-| **Goud** | $3.657/oz | -1,0% |
-| **Brent** | $90,02/vat | -0,5% |
-| **EUR/USD** | 1,067 | -2,8% |
-| **S&P 500** | 7.301 | +3,3% |
-| **AEX** | 1.117 | +1,3% |
-| **DAX** | 25.465 | +0,6% |
-| **Nikkei 225** | 60.482 | +5,1% |
+| **Bitcoin** | ~$44.500 | ↓ −20% in december |
+| **Ethereum** | ~$1.400 | ↓ mee omlaag met BTC |
+| **Goud** | ~$3.670/oz | ↓ druk door Fed-renteverhoging |
+| **Brent olie** | ~$92/vat | ↗ volatiel rond Hormuz-spanningen |
+| **EUR/USD** | 1,07 | ↓ zwakste maand sinds mrt 2025 |
+| **S&P 500** | ~7.350 | ↗ 3-daagse rally, weekwinst |
+| **AEX** | ~1.109 | → vlak, chipfondsen onder druk |
+| **DAX** | ~25.700 | ↗ weekhoogte, AI-rally |
+| **Nikkei 225** | ~60.482 | ↗ +1,2%, tankan verbeterd |
 
-*Bronnen: CoinGecko, Kitco, Trading Economics, Yahoo Finance, Euronext*
+*Indicatieve koersen op basis van meest recente beschikbare data.*
 
 ---
 
 ## 🔗 De Grote Lijnen
 
-Het dominante thema van de week is de **wereldwijde renteverscherping**: de Fed, de ECB en de Bank of Japan verhoogden alle drie hun rente, wat de markten onder druk zet en de euro verzwakt tegenover de dollar. Tegelijk worstelen regeringen van Parijs tot Ankara met **begrotingsdiscipline** — Frankrijk duwde zijn begroting er met artikel 49.3 doorheen, België raakt verlamd door de staatshervorming, en Turkije belooft monetaire strakheid terwijl het defensiebudget explodeert. De **geopolitieke onrust** blijft sluimeren: Rusland zoekt via het Vaticaan diplomatieke kanalen terwijl het tegelijkertijd militaire capaciteit opbouwt, en het Congres trotseerde Trump over de Epstein-dossiers — een signaal dat de checks-and-balances in de VS nog functioneren. Op de grondstoffenmarkten houdt **olie** stand rond $90 door aanhoudende spanningen, terwijl **goud** licht terugvalt nu de rente stijgt. Japan en de EU zoeken via handelsakkoorden stabiliteit in een wereld die steeds meer fragmenteert.
+Het centrale thema deze week is het **wereldwijde verkrappingscircuit**: de Fed, ECB én Bank of Japan verhoogden allemaal de rente, wat een zeldzaam synchroon signaal afgeeft dat inflatie hardnekkiger is dan gehoopt. Dit drukt crypto en goud, maar stuurt tegelijk geld richting aandelen die profiteren van AI-investeringen — vandaar de paradox van dalende Bitcoin naast stijgende tech-indices.
 
----
-*Samengesteld op zondag 20 december 2026*
+De **begrotingspolitiek** loopt als rode draad door Europa: België worstelt met een staatshervorming om de begroting te redden, Frankrijk ramde zijn begroting erdoor met artikel 49.3 tegen massaal straatprotest, en Duitsland ziet zijn groei stokken terwijl gasvoorraden tekortschieten. Overal botst bezuinigingsdruk op maatschappelijk verzet.
+
+Geopolitiek verschuift het zwaartepunt: Rusland zoekt via het Vaticaan diplomatieke ruimte terwijl het tegelijk een Starlink-rivaal aankondigt, China beperkt robotexport in de techoorlog met Washington, en Turkije verdrievoudigt zijn defensiebudget — tekenen dat de nieuwe koude-oorlogsdynamiek zich verdiept. Japan en de EU zoeken juist toenadering via handelsquota, een pragmatisch tegengewicht.
